@@ -1,3 +1,5 @@
+package pl.kuncewicz;
+
 public class Calculator {
 
 
